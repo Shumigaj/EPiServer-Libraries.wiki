@@ -14,7 +14,7 @@ image::https://github.com/Shumigaj/Libraries/blob/master/Images/Epi.Dds.Manager/
 
 2. Internal DDS object (AllowEditingFromDdsEditor attribute)
 
-* DynamicDataStoreObject available
+* IDynamicDataStoreObject available
 
 	[AllowEditingFromDdsEditor]
 	[EPiServerDataStore(AutomaticallyCreateStore = true, AutomaticallyRemapStore = true)]
