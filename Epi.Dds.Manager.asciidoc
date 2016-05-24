@@ -2,15 +2,15 @@
 
 * Main view
 
-
+image::https://github.com/Shumigaj/Libraries/blob/master/Images/Epi.Dds.Manager/Main_view.png?raw=true[Main view from admin page]
 
 * Delete operation
 
-
+image::https://raw.githubusercontent.com/Shumigaj/Libraries/master/Images/Epi.Dds.Manager/Delete_operation.png[Delete operation]
 
 * Pagination
 
-
+image::https://github.com/Shumigaj/Libraries/blob/master/Images/Epi.Dds.Manager/Pagination.png?raw=true[Pagination functionality]
 
 2. Internal DDS object (AllowEditingFromDdsEditor attribute)
 
