@@ -43,7 +43,7 @@ image::https://github.com/Shumigaj/Libraries/blob/master/Images/Epi.Dds.Manager/
 	{
 		public List<Type> GetItems()
 		{
-			return new EditableList<Type>
+			return new List<Type>
 			{
 				typeof(AppStores)
 			};
